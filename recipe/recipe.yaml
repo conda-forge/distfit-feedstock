@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: distfit
-  version: "2.0.3"
+  version: "2.0.4"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/distfit-${{ version }}.tar.gz
-  sha256: f273a1d5528087e7e8f3eebb7a235e6691a7d1ab1c025d1c906f7a9c8346344d
+  sha256: c521deae58ed8f66e214aa06a73f3b6079449c02ba244f1aeb081788e65751c6
 
 build:
   number: 0
